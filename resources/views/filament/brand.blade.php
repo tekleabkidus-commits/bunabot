@@ -1,1 +1,1 @@
-<div class="kb-logo"><span>B</span><div>Buna Bot<small>Audience studio</small></div></div>
+<span class="kb-brand"><i>B</i>Buna Bot</span>
